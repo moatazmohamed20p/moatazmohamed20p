@@ -14,6 +14,25 @@ $ git log --oneline
 * Telegram bots — media tools, downloaders and utilities people actually use
 ```
 
+### 👤 About me
+
+- 📍 Zagazig, Egypt — originally from Hehia, Ash Sharqiyah
+- 🎓 Borg El Arab Technological University — Health Sciences / Medical Devices Engineering
+- 💻 I build Android apps, websites and Telegram bots, and ship them with AI
+- 🗣️ Arabic · English · French · German
+- 🦅 Al Ahly fan · ⚽ Hala Madrid · CR7
+
+### 🔗 Find me
+
+<div align="center">
+
+[![Facebook](https://img.shields.io/badge/Facebook-moataz.mohamed97-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/moataz.mohamed97)
+[![Instagram](https://img.shields.io/badge/Instagram-@moataz__mohamed__97-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/moataz_mohamed_97)
+[![Telegram](https://img.shields.io/badge/Telegram-@eng__mizo99-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/eng_mizo99)
+[![SecretMsg](https://img.shields.io/badge/SecretMsg-secretmsg--mizo9.vercel.app-7C5CFF?style=for-the-badge&logo=vercel&logoColor=white)](https://secretmsg-mizo9.vercel.app)
+
+</div>
+
 ### 🧰 Stack
 
 <div align="center">
