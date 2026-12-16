@@ -50,7 +50,7 @@ $ git log --oneline
 
 <img src="https://streak-stats.demolab.com/?user=moatazmohamed20p&theme=dark&hide_border=true&background=0d0205&ring=ff3c50&fire=ff3c50&currStreakLabel=ff3c50" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=moatazmohamed20p&bg_color=0d0205&color=ff8091&line=ff3c50&point=ffffff&area=true&area_color=ff3c50&hide_border=true" alt="Contribution activity graph" />
+<img width="100%" src="https://ghchart.rshah.org/ff3c50/moatazmohamed20p" alt="Contribution chart" />
 
 </div>
 
