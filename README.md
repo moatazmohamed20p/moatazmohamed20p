@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./banner.png" width="100%" alt="MOATAZ — App & Web Developer, building with AI" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=Hi+I'm+Moataz+Mohamed;App+%26+Web+Developer+from+Egypt;Building+Android+apps%2C+websites+%26+Telegram+bots" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=moatazmohamed20p&label=Profile%20views&color=2ecc71&style=flat" alt="Profile views" />
